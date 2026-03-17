@@ -1,0 +1,10 @@
+/* Not Found (404) page styles
+   Uses .auth-wrap from AuthPage.css for the centred narrow layout */
+
+.not-found-code {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--brand);
+  line-height: 1;
+}

@@ -1,0 +1,7 @@
+/* Base styles — page-specific CSS lives in src/styles/<PageName>.css
+   and is imported directly by its corresponding page component.      */
+
+@import "./styles/global.css";
+@import "./styles/layout.css";
+@import "./styles/components.css";
+@import "./styles/notifications.css";

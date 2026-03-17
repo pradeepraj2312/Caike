@@ -1,0 +1,35 @@
+/* Profile page styles
+   Relies on shared classes: .panel, .stack, .stack-lg, .btn
+   Also imports CartPage.css (.cart-item) and CustomizationPage.css (.preview-box) */
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--brand-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  color: #7b3f20;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-field-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.profile-field-row input {
+  flex: 1;
+  min-width: 0;
+}

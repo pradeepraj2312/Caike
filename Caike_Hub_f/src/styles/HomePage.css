@@ -1,0 +1,132 @@
+.hero-panel {
+  position: relative;
+  padding: clamp(1.1rem, 2vw, 1.7rem);
+  border-radius: 1.3rem;
+  border: 1px solid #f0c9a2;
+  background:
+    linear-gradient(160deg, rgba(255, 249, 241, 0.98), rgba(255, 232, 203, 0.95)),
+    url("https://images.unsplash.com/photo-1559622214-f8a9850965bb?q=80&w=1400") center/cover;
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  gap: 0.95rem;
+  animation: floatIn 0.45s ease;
+}
+
+.hero-panel::before,
+.hero-panel::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.hero-panel::before {
+  width: 90px;
+  height: 90px;
+  top: -24px;
+  right: 5%;
+  background: radial-gradient(circle, rgba(255, 191, 130, 0.56), rgba(255, 191, 130, 0));
+  animation: sprinkleFloat 3.1s ease-in-out infinite;
+}
+
+.hero-panel::after {
+  width: 62px;
+  height: 62px;
+  bottom: -16px;
+  left: 3%;
+  background: radial-gradient(circle, rgba(255, 141, 154, 0.34), rgba(255, 141, 154, 0));
+  animation: sprinkleFloat 2.6s ease-in-out infinite reverse;
+}
+
+.hero-panel p {
+  max-width: 70ch;
+}
+
+.eyebrow {
+  width: fit-content;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #7b3f20;
+}
+
+.hero-actions {
+  margin-top: 0.2rem;
+}
+
+.hero-metrics {
+  margin-top: 0.35rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.metric-card {
+  padding: 0.75rem;
+  border: 1px solid #efc8a1;
+  border-radius: 0.85rem;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(1px);
+}
+
+.metric-card h3 {
+  margin-bottom: 0.2rem;
+  font-size: 1.25rem;
+}
+
+.metric-card p {
+  font-size: 0.88rem;
+  color: #674e3d;
+}
+
+.promo-card,
+.feature-tile {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.promo-card:hover,
+.feature-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 28px rgba(95, 52, 18, 0.15);
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+@media (max-width: 980px) {
+  .hero-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .feature-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes sprinkleFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}

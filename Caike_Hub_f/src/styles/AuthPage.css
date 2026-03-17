@@ -1,0 +1,5 @@
+.auth-wrap {
+  width: min(560px, 100%);
+  margin: 1.6rem auto;
+  animation: floatIn 0.35s ease;
+}
